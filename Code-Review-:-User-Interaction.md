@@ -27,9 +27,14 @@ Scenario 3: "Je zoekt de contact pagina in de chatbox" Dit was helaas ook niet s
 _De onsuccesvolle scenario’s heb ik niet kunnen verwerken omdat ik op dat moment van userstory ben veranderd._
 
 
-### Nieuwe website
+### Nieuwe website eerste poging
 <img width="444" alt="Screenshot 2023-02-01 at 18 53 03" src="https://user-images.githubusercontent.com/112861555/216123496-396f9b4a-958a-4ccc-a0a7-68e908fc5ff3.png">
 
 ### Issues
 
 <img width="800" alt="Screenshot 2023-02-02 at 10 29 11" src="https://user-images.githubusercontent.com/112861555/216285450-f476af51-5fc1-45e8-9da6-f7a2e581a4b2.png">
+
+### Nieuwe website tweede poging
+
+<img width="1346" alt="Screenshot 2023-03-07 at 11 35 45" src="https://user-images.githubusercontent.com/112861555/223399604-fa876c02-7356-4efa-9268-9a40a26aa904.png">
+
